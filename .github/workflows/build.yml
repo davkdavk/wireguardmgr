@@ -19,7 +19,7 @@ jobs:
             name: wgprofile-gui-linux-x86_64
             artifact: wgprofile-gui-linux-x86_64
           - os: windows-latest
-            name: wgprofile-gui-windows-x86_64.exe
+            name: wgprofile-gui-windows-x86_64
             artifact: wgprofile-gui-windows-x86_64.exe
             gui_flag: "--windowed"
 
