@@ -17,7 +17,7 @@ from cryptography.hazmat.primitives.asymmetric.x25519 import X25519PrivateKey, X
 
 # Defaults tuned for an EdgeRouterX WireGuard server
 DEFAULT_SERVER_ENDPOINT = "changeme.example.com:51820"
-DEFAULT_CLIENT_NETWORK = "10.13.37.0/24"
+DEFAULT_CLIENT_NETWORK = "10.9.0.0/24"
 DEFAULT_DNS = "1.1.1.1"
 DEFAULT_OUTPUT_DIR = Path("profiles")
 
