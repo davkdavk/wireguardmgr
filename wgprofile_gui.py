@@ -167,15 +167,14 @@ class WgProfileGui:
         except OSError as e:
             messagebox.showerror("Error", str(e))
             return
-        if cfg.get("PrivateKey"):
-            self.server_key.set("")
-            self.status.set("Loaded file contains a PrivateKey — enter the SERVER's PublicKey below")
-            return
         if cfg.get("PublicKey"):
             self.server_key.set(cfg["PublicKey"])
         if cfg.get("Endpoint") and ":" in cfg["Endpoint"]:
             self.endpoint.set(cfg["Endpoint"])
-        self.status.set(f"Loaded settings from {Path(path).name}")
+        if cfg.get("PrivateKey"):
+            self.status.set(f"Loaded server settings from client config {Path(path).name}")
+        else:
+            self.status.set(f"Loaded settings from {Path(path).name}")
 
     def _open_dir(self):
         d = Path(self.output_dir.get())
